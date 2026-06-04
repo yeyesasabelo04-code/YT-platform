@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;600;700;900&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0d0508;
+  --bg2: #130a0e;
+  --bg3: #1a0d12;
+  --bg4: #221018;
+  --maroon: #3d0015;
+  --maroon2: #5c0020;
+  --crimson: #c8001a;
+  --crimson2: #e8001f;
+  --crimson3: #ff1a35;
+  --gold: #c8941a;
+  --gold2: #e8b020;
+  --text: #f0e6ea;
+  --text2: #c4a8b2;
+  --text3: #8a6070;
+  --green: #00e87a;
+  --green2: #00c468;
+  --red: #ff1a35;
+  --grey: #3a2030;
+  --grey2: #2a1520;
+  --border: rgba(200, 0, 26, 0.25);
+  --border2: rgba(200, 0, 26, 0.12);
+  --glow: rgba(200, 0, 26, 0.4);
+  --font-mono: 'Share Tech Mono', monospace;
+  --font-body: 'Rajdhani', sans-serif;
+  --font-display: 'Orbitron', monospace;
+  --max-w: 430px;
+  --nav-h: 64px;
+}
+
+html,
+body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+}
